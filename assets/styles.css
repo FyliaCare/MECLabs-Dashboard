@@ -1,0 +1,31 @@
+/* Extra polish */
+:root {
+  --brand-yellow: #FFD100;
+  --brand-black: #000000;
+}
+/* Header bar */
+.mecl-header {
+  background: var(--brand-yellow);
+  color: var(--brand-black);
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+.mecl-kpi {
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+.mecl-btn {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #000;
+  text-decoration: none;
+}
+/* Tables */
+thead tr th {
+  background: #FFF4BF !important;
+}
